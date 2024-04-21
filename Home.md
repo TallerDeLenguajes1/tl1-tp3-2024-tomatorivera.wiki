@@ -1,1 +1,1 @@
-Welcome to the tl1-tp3-2024-tomatorivera wiki!
+[Página siguiente](https://github.com/TallerDeLenguajes1/tl1-tp3-2024-tomatorivera/wiki/Página-principal)
