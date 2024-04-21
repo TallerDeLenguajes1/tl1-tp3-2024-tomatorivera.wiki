@@ -1,1 +1,2 @@
-[Página siguiente](https://github.com/TallerDeLenguajes1/tl1-tp3-2024-tomatorivera/wiki/Página-principal)
+[Punto 6](https://github.com/TallerDeLenguajes1/tl1-tp3-2024-tomatorivera/wiki/Preguntas-del-punto-6)
+[Punto 7](https://github.com/TallerDeLenguajes1/tl1-tp3-2024-tomatorivera/wiki/Preguntas-del-punto-7)
